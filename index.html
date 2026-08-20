@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="CampusPulse - Smart Campus Assistant for students">
+
+    <title>CampusPulse | Smart Campus Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="topbar">
+
+        <div class="brand">
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                ☰
+            </button>
+
+            <div class="brand-icon">CP</div>
+
+            <div>
+                <h1>CampusPulse</h1>
+                <span>Smart Campus Assistant</span>
+            </div>
+        </div>
+
+        <div class="top-actions">
+
+            <button class="icon-btn" id="notificationBtn"
+                    aria-label="Notifications">
+                🔔
+                <span class="notification-dot"></span>
+            </button>
+
+            <button class="icon-btn" id="themeBtn"
+                    aria-label="Toggle dark mode">
+                🌙
+            </button>
+
+            <div class="user-badge">
+                JR
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN LAYOUT ================= -->
+
+    <div class="app-layout">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar" id="sidebar">
+
+            <nav>
+
+                <button class="nav-item active" data-section="dashboard">
+                    <span>🏠</span>
+                    <span>Dashboard</span>
+                </button>
+
+                <button class="nav-item" data-section="schedule">
+                    <span>📅</span>
+                    <span>Schedule</span>
+                </button>
+
+                <button class="nav-item" data-section="events">
+                    <span>🎫</span>
+                    <span>Events</span>
+                </button>
+
+                <button class="nav-item" data-section="tasks">
+                    <span>📝</span>
+                    <span>Tasks</span>
+                </button>
+
+                <button class="nav-item" data-section="resources">
+                    <span>📚</span>
+                    <span>Resources</span>
+                </button>
+
+                <button class="nav-item" data-section="announcements">
+                    <span>📢</span>
+                    <span>Announcements</span>
+                </button>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="campus-status">
+                    <span class="status-dot"></span>
+                    Campus Online
+                </div>
+
+                <p>CampusPulse v1.0</p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= CONTENT ================= -->
+
+        <main class="main-content">
+
+
+            <!-- ================= DASHBOARD ================= -->
+
+            <section id="dashboard" class="page-section active-section">
+
+                <div class="welcome-row">
+
+                    <div>
+                        <p class="eyebrow">STUDENT DASHBOARD</p>
+
+                        <h2>
+                            Good morning, <span>Jeyaraj</span> 👋
+                        </h2>
+
+                        <p class="subtitle">
+                            Here's what's happening around your campus today.
+                        </p>
+                    </div>
+
+                    <div class="date-card">
+                        <strong id="currentDate">Today</strong>
+                        <span id="currentTime">00:00</span>
+                    </div>
+
+                </div>
+
+
+                <!-- STATISTICS -->
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon blue">
+                            📚
+                        </div>
+
+                        <div>
+                            <span>Today's Classes</span>
+                            <strong id="classCount">4</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon purple">
+                            📝
+                        </div>
+
+                        <div>
+                            <span>Pending Tasks</span>
+                            <strong id="taskCount">0</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon orange">
+                            🎫
+                        </div>
+
+                        <div>
+                            <span>Upcoming Events</span>
+                            <strong id="eventCount">3</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon green">
+                            📈
+                        </div>
+
+                        <div>
+                            <span>Weekly Progress</span>
+                            <strong>78%</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DASHBOARD GRID -->
+
+                <div class="dashboard-grid">
+
+
+                    <!-- TODAY'S SCHEDULE -->
+
+                    <div class="panel">
+
+                        <div class="panel-header">
+
+                            <div>
+                                <p class="eyebrow">TODAY</p>
+                                <h3>Class Schedule</h3>
+                            </div>
+
+                            <button class="text-btn"
+                                    data-open-section="schedule">
+                                View All
+                            </button>
+
+                        </div>
+
+                        <div class="schedule-list">
+
+                            <div class="schedule-item">
+
+                                <div class="time">
+                                    09:00
+                                </div>
+
+                                <div class="schedule-info">
+                                    <strong>Web Development</strong>
+                                    <span>Lab 204 • Dr. Kumar</span>
+                                </div>
+
+                                <span class="schedule-status live">
+                                    Now
+                                </span>
+
+                            </div>
+
+
+                            <div class="schedule-item">
+
+                                <div class="time">
+                                    11:00
+                                </div>
+
+                                <div class="schedule-info">
+                                    <strong>Database Management</strong>
+                                    <span>Room 302 • Prof. Ravi</span>
+                                </div>
+
+                                <span class="schedule-status">
+                                    Upcoming
+                                </span>
+
+                            </div>
+
+
+                            <div class="schedule-item">
+
+                                <div class="time">
+                                    14:00
+                                </div>
+
+                                <div class="schedule-info">
+                                    <strong>Computer Networks</strong>
+                                    <span>Room 205 • Prof. Arun</span>
+                                </div>
+
+                                <span class="schedule-status">
+                                    Upcoming
+                                </span>
+
+                            </div>
+
+
+                            <div class="schedule-item">
+
+                                <div class="time">
+                                    16:00
+                                </div>
+
+                                <div class="schedule-info">
+                                    <strong>Java Programming</strong>
+                                    <span>Lab 105 • Ms. Priya</span>
+                                </div>
+
+                                <span class="schedule-status">
+                                    Upcoming
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ANNOUNCEMENTS -->
+
+                    <div class="panel">
+
+                        <div class="panel-header">
+
+                            <div>
+                                <p class="eyebrow">CAMPUS NEWS</p>
+                                <h3>Latest Announcements</h3>
+                            </div>
+
+                            <button class="text-btn"
+                                    data-open-section="announcements">
+                                See All
+                            </button>
+
+                        </div>
+
+                        <div class="announcement-list">
+
+                            <article class="announcement">
+
+                                <div class="announcement-icon">
+                                    📢
+                                </div>
+
+                                <div>
+                                    <strong>
+                                        Internal Hackathon Registration
+                                    </strong>
+
+                                    <p>
+                                        Registration closes this Friday.
+                                    </p>
+
+                                    <small>
+                                        2 hours ago
+                                    </small>
+                                </div>
+
+                            </article>
+
+
+                            <article class="announcement">
+
+                                <div class="announcement-icon">
+                                    🎓
+                                </div>
+
+                                <div>
+                                    <strong>
+                                        Placement Training Session
+                                    </strong>
+
+                                    <p>
+                                        Aptitude training starts tomorrow.
+                                    </p>
+
+                                    <small>
+                                        Yesterday
+                                    </small>
+                                </div>
+
+                            </article>
+
+
+                            <article class="announcement">
+
+                                <div class="announcement-icon">
+                                    🏆
+                                </div>
+
+                                <div>
+                                    <strong>
+                                        Project Expo 2026
+                                    </strong>
+
+                                    <p>
+                                        Teams can submit their projects now.
+                                    </p>
+
+                                    <small>
+                                        2 days ago
+                                    </small>
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK ACTIONS -->
+
+                <div class="panel quick-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <p class="eyebrow">PRODUCTIVITY</p>
+                            <h3>Quick Actions</h3>
+                        </div>
+
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <button class="quick-action"
+                                data-open-section="tasks">
+                            <span>➕</span>
+                            <strong>Add Task</strong>
+                            <small>Track your assignments</small>
+                        </button>
+
+                        <button class="quick-action"
+                                data-open-section="schedule">
+                            <span>📅</span>
+                            <strong>View Schedule</strong>
+                            <small>Check today's classes</small>
+                        </button>
+
+                        <button class="quick-action"
+                                data-open-section="resources">
+                            <span>📚</span>
+                            <strong>Study Resources</strong>
+                            <small>Find learning materials</small>
+                        </button>
+
+                        <button class="quick-action"
+                                data-open-section="events">
+                            <span>🎫</span>
+                            <strong>Campus Events</strong>
+                            <small>Discover upcoming events</small>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= SCHEDULE ================= -->
+
+            <section id="schedule" class="page-section">
+
+                <div class="page-heading">
+
+                    <div>
+                        <p class="eyebrow">ACADEMIC</p>
+                        <h2>Class Schedule</h2>
+                        <p>Keep track of your daily classes.</p>
+                    </div>
+
+                    <button class="primary-btn">
+                        + Add Class
+                    </button>
+
+                </div>
+
+
+                <div class="filter-bar">
+
+                    <button class="filter-btn active">
+                        Today
+                    </button>
+
+                    <button class="filter-btn">
+                        Monday
+                    </button>
+
+                    <button class="filter-btn">
+                        Tuesday
+                    </button>
+
+                    <button class="filter-btn">
+                        Wednesday
+                    </button>
+
+                </div>
+
+
+                <div class="full-schedule">
+
+                    <div class="class-card">
+
+                        <span class="class-time">
+                            09:00 AM
+                        </span>
+
+                        <div>
+                            <h3>Web Development</h3>
+                            <p>Lab 204 • Dr. Kumar</p>
+                        </div>
+
+                        <span class="class-tag">
+                            IT
+                        </span>
+
+                    </div>
+
+
+                    <div class="class-card">
+
+                        <span class="class-time">
+                            11:00 AM
+                        </span>
+
+                        <div>
+                            <h3>Database Management</h3>
+                            <p>Room 302 • Prof. Ravi</p>
+                        </div>
+
+                        <span class="class-tag">
+                            IT
+                        </span>
+
+                    </div>
+
+
+                    <div class="class-card">
+
+                        <span class="class-time">
+                            02:00 PM
+                        </span>
+
+                        <div>
+                            <h3>Computer Networks</h3>
+                            <p>Room 205 • Prof. Arun</p>
+                        </div>
+
+                        <span class="class-tag">
+                            CORE
+                        </span>
+
+                    </div>
+
+
+                    <div class="class-card">
+
+                        <span class="class-time">
+                            04:00 PM
+                        </span>
+
+                        <div>
+                            <h3>Java Programming</h3>
+                            <p>Lab 105 • Ms. Priya</p>
+                        </div>
+
+                        <span class="class-tag">
+                            JAVA
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= EVENTS ================= -->
+
+            <section id="events" class="page-section">
+
+                <div class="page-heading">
+
+                    <div>
+                        <p class="eyebrow">CAMPUS LIFE</p>
+                        <h2>Upcoming Events</h2>
+                        <p>Discover what's happening on campus.</p>
+                    </div>
+
+                    <div class="search-box">
+                        🔍
+                        <input type="search"
+                               id="eventSearch"
+                               placeholder="Search events...">
+                    </div>
+
+                </div>
+
+
+                <div class="event-grid" id="eventList">
+
+                    <article class="event-card">
+
+                        <div class="event-date">
+                            <strong>25</strong>
+                            <span>JUN</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <span class="event-category">
+                                TECH
+                            </span>
+
+                            <h3>Smart Campus Hackathon</h3>
+
+                            <p>
+                                Build innovative solutions for
+                                real campus problems.
+                            </p>
+
+                            <div class="event-meta">
+                                📍 Innovation Lab
+                                <br>
+                                🕐 10:00 AM
+                            </div>
+
+                        </div>
+
+                        <button class="outline-btn">
+                            Register
+                        </button>
+
+                    </article>
+
+
+                    <article class="event-card">
+
+                        <div class="event-date">
+                            <strong>28</strong>
+                            <span>JUN</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <span class="event-category">
+                                WORKSHOP
+                            </span>
+
+                            <h3>Modern Web Development</h3>
+
+                            <p>
+                                Hands-on workshop covering modern
+                                frontend development.
+                            </p>
+
+                            <div class="event-meta">
+                                📍 Seminar Hall
+                                <br>
+                                🕐 02:00 PM
+                            </div>
+
+                        </div>
+
+                        <button class="outline-btn">
+                            Register
+                        </button>
+
+                    </article>
+
+
+                    <article class="event-card">
+
+                        <div class="event-date">
+                            <strong>02</strong>
+                            <span>JUL</span>
+                        </div>
+
+                        <div class="event-content">
+
+                            <span class="event-category">
+                                CAREER
+                            </span>
+
+                            <h3>Placement Preparation Day</h3>
+
+                            <p>
+                                Resume building, aptitude and
+                                interview preparation.
+                            </p>
+
+                            <div class="event-meta">
+                                📍 Auditorium
+                                <br>
+                                🕐 09:30 AM
+                            </div>
+
+                        </div>
+
+                        <button class="outline-btn">
+                            Register
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= TASKS ================= -->
+
+            <section id="tasks" class="page-section">
+
+                <div class="page-heading">
+
+                    <div>
+                        <p class="eyebrow">PRODUCTIVITY</p>
+                        <h2>My Tasks</h2>
+                        <p>Manage assignments and academic work.</p>
+                    </div>
+
+                    <button class="primary-btn" id="addTaskBtn">
+                        + Add Task
+                    </button>
+
+                </div>
+
+
+                <div class="task-input-area" id="taskInputArea">
+
+                    <input type="text"
+                           id="taskInput"
+                           placeholder="Enter a new task...">
+
+                    <select id="taskPriority">
+
+                        <option value="Normal">
+                            Normal Priority
+                        </option>
+
+                        <option value="High">
+                            High Priority
+                        </option>
+
+                        <option value="Low">
+                            Low Priority
+                        </option>
+
+                    </select>
+
+                    <button class="primary-btn" id="saveTaskBtn">
+                        Add Task
+                    </button>
+
+                </div>
+
+
+                <div class="task-filters">
+
+                    <button class="filter-btn active"
+                            data-filter="all">
+                        All
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="pending">
+                        Pending
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="completed">
+                        Completed
+                    </button>
+
+                </div>
+
+
+                <div class="task-list" id="taskList">
+
+                    <div class="empty-task">
+
+                        <span>📝</span>
+
+                        <h3>No tasks yet</h3>
+
+                        <p>
+                            Add your first academic task to get started.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= RESOURCES ================= -->
+
+            <section id="resources" class="page-section">
+
+                <div class="page-heading">
+
+                    <div>
+                        <p class="eyebrow">LEARNING</p>
+                        <h2>Study Resources</h2>
+                        <p>Useful resources for your learning journey.</p>
+                    </div>
+
+                    <div class="search-box">
+                        🔍
+                        <input type="search"
+                               id="resourceSearch"
+                               placeholder="Search resources...">
+                    </div>
+
+                </div>
+
+
+                <div class="resource-filters">
+
+                    <button class="filter-btn active">
+                        All
+                    </button>
+
+                    <button class="filter-btn">
+                        Programming
+                    </button>
+
+                    <button class="filter-btn">
+                        Database
+                    </button>
+
+                    <button class="filter-btn">
+                        Networking
+                    </button>
+
+                </div>
+
+
+                <div class="resource-grid" id="resourceList">
+
+                    <article class="resource-card">
+
+                        <div class="resource-icon blue">
+                            💻
+                        </div>
+
+                        <span>PROGRAMMING</span>
+
+                        <h3>Java Programming</h3>
+
+                        <p>
+                            Learn Java fundamentals, OOP,
+                            collections and problem solving.
+                        </p>
+
+                        <button class="resource-btn">
+                            Explore →
+                        </button>
+
+                    </article>
+
+
+                    <article class="resource-card">
+
+                        <div class="resource-icon purple">
+                            🌐
+                        </div>
+
+                        <span>WEB</span>
+
+                        <h3>Frontend Development</h3>
+
+                        <p>
+                            HTML, CSS, JavaScript and responsive
+                            web development resources.
+                        </p>
+
+                        <button class="resource-btn">
+                            Explore →
+                        </button>
+
+                    </article>
+
+
+                    <article class="resource-card">
+
+                        <div class="resource-icon orange">
+                            🗄️
+                        </div>
+
+                        <span>DATABASE</span>
+
+                        <h3>SQL & DBMS</h3>
+
+                        <p>
+                            Practice SQL queries, database concepts
+                            and normalization.
+                        </p>
+
+                        <button class="resource-btn">
+                            Explore →
+                        </button>
+
+                    </article>
+
+
+                    <article class="resource-card">
+
+                        <div class="resource-icon green">
+                            🔗
+                        </div>
+
+                        <span>NETWORKING</span>
+
+                        <h3>Computer Networks</h3>
+
+                        <p>
+                            Explore networking fundamentals,
+                            protocols and architectures.
+                        </p>
+
+                        <button class="resource-btn">
+                            Explore →
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= ANNOUNCEMENTS ================= -->
+
+            <section id="announcements" class="page-section">
+
+                <div class="page-heading">
+
+                    <div>
+                        <p class="eyebrow">CAMPUS UPDATES</p>
+                        <h2>Announcements</h2>
+                        <p>Stay updated with important campus news.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="announcement-page">
+
+                    <article class="news-card">
+
+                        <div class="news-icon">
+                            📢
+                        </div>
+
+                        <div class="news-content">
+
+                            <div class="news-top">
+                                <span class="news-category">
+                                    IMPORTANT
+                                </span>
+
+                                <small>
+                                    Today
+                                </small>
+                            </div>
+
+                            <h3>
+                                Internal Hackathon Registration Open
+                            </h3>
+
+                            <p>
+                                Students interested in participating
+                                in the internal hackathon can register
+                                before Friday.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="news-card">
+
+                        <div class="news-icon">
+                            🎓
+                        </div>
+
+                        <div class="news-content">
+
+                            <div class="news-top">
+                                <span class="news-category">
+                                    PLACEMENT
+                                </span>
+
+                                <small>
+                                    Yesterday
+                                </small>
+                            </div>
+
+                            <h3>
+                                Placement Training Session
+                            </h3>
+
+                            <p>
+                                Aptitude and communication training
+                                sessions will begin tomorrow.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="news-card">
+
+                        <div class="news-icon">
+                            🏆
+                        </div>
+
+                        <div class="news-content">
+
+                            <div class="news-top">
+                                <span class="news-category">
+                                    EVENT
+                                </span>
+
+                                <small>
+                                    2 days ago
+                                </small>
+                            </div>
+
+                            <h3>
+                                Annual Project Expo 2026
+                            </h3>
+
+                            <p>
+                                Final-year and pre-final-year students
+                                can submit innovative projects.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- ================= NOTIFICATION PANEL ================= -->
+
+    <div class="notification-panel" id="notificationPanel">
+
+        <div class="notification-header">
+
+            <h3>Notifications</h3>
+
+            <button id="closeNotifications">
+                ×
+            </button>
+
+        </div>
+
+        <div class="notification-item">
+            📢 Hackathon registration closes Friday.
+        </div>
+
+        <div class="notification-item">
+            🎓 Placement training starts tomorrow.
+        </div>
+
+        <div class="notification-item">
+            📅 Project Expo registration is open.
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <strong>CampusPulse</strong>
+
+        <span>
+            Smart Campus Assistant • Built with HTML, CSS & JavaScript
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
